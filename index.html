@@ -1,113 +1,817 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>JoJonatas Coelho | Portfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #313131;
-            color: #222;
-        }
-        header {
-            background: #222;
-            color: #fff;
-            padding: 2rem 1rem;
-            text-align: center;
-        }
-        main {
-            max-width: 800px;
-            margin: 2rem auto;
-            color: #fff;
-            background: #222;
-            padding: 2rem;
-            border-radius: 8px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-        }
-        h1 {
-            margin: 0 0 0.5rem 0;
-        }
-        .projects {
-            margin-top: 2rem;
-        }
-        .project {
-            margin-bottom: 1.5rem;
-            padding-bottom: 1rem;
-            border-bottom: 1px solid #eee;
-        }
-        .project:last-child {
-            border-bottom: none;
-        }
-        footer {
-            background: #222;
-            color: #fff;
-            position: fixed;
-            bottom: 0;
-            width: 100%;
-            text-align: center;
-            padding: 1rem;
-            color: #888;
-            font-size: 0.9rem;
-        }
-        a {
-            color: #007acc;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .picture {
-            width: 150px;
-            height: 150px;
-            height: auto;
-            border-radius: 8px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jonatas Cleyton Fonseca Coelho | Desenvolvedor Backend &amp; Pesquisador</title>
+  <meta name="description" content="Portfólio de Jonatas Cleyton Fonseca Coelho (@JoJonatasCoelho) — Estudante de Ciência da Computação no IFCE, Desenvolvedor Backend (Java/Spring Boot, Python, Node.js, Docker, Apache Kafka) e 1º autor no SBGames 2026.">
+  <meta name="author" content="Jonatas Cleyton Fonseca Coelho">
+  <meta property="og:title" content="Jonatas Cleyton Fonseca Coelho | Desenvolvedor Backend & Pesquisador">
+  <meta property="og:description" content="Desenvolvedor Backend (Java/Spring Boot, Python, Node.js, Kafka, Docker), estudante de Ciência da Computação no IFCE e pesquisador no GPCE-Games / SBGames 2026.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://jojonatascoelho.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/126716048?v=4">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <img src="https://avatars.githubusercontent.com/u/126716048?v=4" alt="JoJonatas Coelho" class="picture">
-        <h1>JoJonatas Coelho</h1>
-        <p>Software Developer | Portfolio</p>
-        <nav>
-            <a href="https://github.com/JoJonatasCoelho" target="_blank">GitHub</a>
-            &nbsp;|&nbsp;
-            <a href="mailto:jonatas.coelho62@aluno.ifce.edu.br">Contact</a>
-        </nav>
-    </header>
-    <main>
-        <section>
-            <h2>About Me</h2>
-            <p>
-                Welcome to my portfolio! I'm John, a Computer Science student at IFCE and a passionate developer with a strong interest in software engineering and system design. 
-                I'm driven by curiosity and committed to writing high quality, maintainable, and efficient code. 
+  <a href="#main-content" class="skip-link" data-i18n="skip">Pular para o conteúdo principal</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="brand" aria-label="Início">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>JoJonatasCoelho</span>
+      </a>
+
+      <nav aria-label="Navegação principal">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about" data-i18n="nav.about">Sobre</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experiência</a></li>
+          <li><a href="#research" data-i18n="nav.research">Pesquisa</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projetos</a></li>
+          <li><a href="#education" data-i18n="nav.education">Formação</a></li>
+          <li><a href="#contact" data-i18n="nav.contact">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="lang-toggle" class="icon-btn" type="button" aria-label="Switch to English">EN</button>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch to light theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" style="display:none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button id="menu-toggle" class="icon-btn menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="status-badge">
+              <span class="status-pulse" aria-hidden="true"></span>
+              <span data-i18n="hero.badge">Aberto a oportunidades em Backend &amp; Engenharia de Software</span>
+            </div>
+
+            <h1 class="hero-title">
+              Jonatas Cleyton<br>
+              <span class="gradient-text">Fonseca Coelho</span>
+            </h1>
+
+            <p class="hero-subtitle" data-i18n="hero.subtitle">
+              Desenvolvedor Backend · Estudante de Ciência da Computação (IFCE) · Pesquisador SBGames
             </p>
-                See some of my projects below, and feel free to reach out if you'd like to collaborate or learn more about my work.
+
+            <p class="hero-description" data-i18n="hero.desc">
+              Construo APIs RESTful robustas, microsserviços orientados a eventos e sistemas web bem documentados com foco em Java (Spring Boot), Python, Node.js, Docker e Apache Kafka. Uno engenharia de software aplicada à pesquisa científica em computação de entretenimento.
             </p>
-        </section>
-        <section class="projects">
-            <h2>Projects</h2>
-            <div class="project">
-                <h3>SoftCards</h3>
-                <p>RESTful API for SoftCards, a flashcard-based learning system with spaced repetition. 
-                    This project was developed with a focus on software engineering best practices, 
-                    clean architecture, and security. <a href="https://github.com/JoJonatasCoelho/SoftCards.git" target="_blank">View on GitHub</a></p>
+
+            <div class="hero-cta">
+              <a href="#projects" class="btn btn-primary">
+                <span data-i18n="hero.cta.projects">Explorar Projetos</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a href="#contact" class="btn btn-secondary" data-i18n="hero.cta.contact">Entrar em Contato</a>
             </div>
-            <div class="project">
-                <h3>NNEnterpriseManagement</h3>
-                <p>An enterprise management system written using Nest.js and Node.js. <a href="https://github.com/JoJonatasCoelho/NNEnterpriseManagement.git" target="_blank">View on GitHub</a></p>
+
+            <div class="social-row">
+              <a href="https://github.com/JoJonatasCoelho" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.76 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.24 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                GitHub
+              </a>
+              <a href="https://www.linkedin.com/in/jonatas-cleyton-fonseca-325121292" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3V9zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.62c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21h-4V9z"/></svg>
+                LinkedIn
+              </a>
+              <a href="https://jojonatascoelho.itch.io/" target="_blank" rel="noopener noreferrer" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="3"></rect><line x1="6" y1="12" x2="10" y2="12"></line><line x1="8" y1="10" x2="8" y2="14"></line><circle cx="15.5" cy="11" r="1"></circle><circle cx="17.5" cy="13" r="1"></circle></svg>
+                Itch.io
+              </a>
+              <a href="mailto:jonatas.coelho62@aluno.ifce.edu.br" class="social-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 7-10 7L2 7"></path></svg>
+                Email
+              </a>
             </div>
-            <div class="project">
-                <h3>Focus-Backend</h3>
-                <p>I was responsible for managing and developing the <a href="https://github.com/SoftworksFocus">Focus Project</a>, which includes the <a href="https://github.com/SoftworksFocus/Focus-Backend.git" target="_blank">Focus-Backend</a>.</p>
+          </div>
+
+          <aside class="profile-card" aria-label="Resumo técnico">
+            <div class="profile-header">
+              <div class="avatar-wrap">
+                <img src="https://avatars.githubusercontent.com/u/126716048?v=4" alt="Foto de perfil de Jonatas Cleyton Fonseca Coelho" width="82" height="82">
+              </div>
+              <div class="profile-meta">
+                <h2>John / Jonatas</h2>
+                <p class="profile-handle">@JoJonatasCoelho</p>
+                <p class="profile-location" data-i18n="hero.location">Maracanaú, Ceará — Brasil</p>
+              </div>
             </div>
-            <p>See more on my <a href="https://github.com/JoJonatasCoelho" target="_blank">GitHub</a>.</p>
-        </section>
-    </main>
-    <footer>
-        &copy; 2024 JoJonatas Coelho. All rights reserved.
-    </footer>
+
+            <div class="terminal-box" aria-label="Perfil em formato JSON">
+              <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+              <div><span class="t-dim">{</span></div>
+              <div>&nbsp;&nbsp;<span class="t-key">"focus"</span>: <span class="t-str">"Backend &amp; Distributed Systems"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="t-key">"stack"</span>: [<span class="t-str">"Java/Spring"</span>, <span class="t-str">"Python"</span>, <span class="t-str">"Node.js"</span>, <span class="t-str">"Kafka"</span>, <span class="t-str">"Docker"</span>],</div>
+              <div>&nbsp;&nbsp;<span class="t-key">"labs"</span>: [<span class="t-str">"NUVEN"</span>, <span class="t-str">"GPCE-Games"</span>, <span class="t-str">"LASIC"</span>],</div>
+              <div>&nbsp;&nbsp;<span class="t-key">"paper"</span>: <span class="t-str">"SBGames 2026 (1st Author)"</span>,</div>
+              <div>&nbsp;&nbsp;<span class="t-key">"env"</span>: <span class="t-str">"Linux · Neovim · tmux · GitFlow"</span></div>
+              <div><span class="t-dim">}</span></div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="highlights-strip reveal">
+          <div class="highlight-item">
+            <div class="highlight-value" data-i18n="hero.stat1.value">Java · Python · Node</div>
+            <div class="highlight-label" data-i18n="hero.stat1.label">APIs RESTful, Spring Boot, NestJS e FastAPI</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-value" data-i18n="hero.stat2.value">Kafka &amp; Docker</div>
+            <div class="highlight-label" data-i18n="hero.stat2.label">Microsserviços, mensageria e containers</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-value" data-i18n="hero.stat3.value">1º Autor · SBGames</div>
+            <div class="highlight-label" data-i18n="hero.stat3.label">Pesquisa IFCE · UNICAMP · UNESP</div>
+          </div>
+          <div class="highlight-item">
+            <div class="highlight-value" data-i18n="hero.stat4.value">30+ Repositórios</div>
+            <div class="highlight-label" data-i18n="hero.stat4.label">Backend, Web, Godot 4 e Baixo Nível</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & SKILLS -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="about.kicker">01 // Sobre &amp; Competências</span>
+          <h2 class="section-title" data-i18n="about.title">Engenharia de software orientada a clareza, integração e performance</h2>
+          <p class="section-subtitle" data-i18n="about.subtitle">Da arquitetura de APIs e mensageria assíncrona até simulações de sistemas operacionais e pesquisa acadêmica interinstitucional.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-copy reveal">
+            <p data-i18n="about.p1">Sou estudante de Ciência da Computação no Instituto Federal do Ceará (IFCE – Campus Maracanaú), com foco prático em desenvolvimento backend, integração de sistemas, depuração de defeitos e arquitetura limpa.</p>
+            <p data-i18n="about.p2">Ao longo da minha trajetória em laboratórios de pesquisa e projetos práticos, venho atuando com Java (Spring Boot), Python (FastAPI/Flask), Node.js (NestJS/Express) e C# (.NET), integrando bancos de dados relacionais e NoSQL, containers Docker e mensageria assíncrona com Apache Kafka.</p>
+            <p data-i18n="about.p3">Valorizo código legível (Clean Code e SOLID), versionamento estruturado com Git/GitFlow, documentação técnica clara (Markdown e LaTeX) e produtividade em ambiente Linux (Neovim, tmux e zsh).</p>
+
+            <div class="pillars">
+              <div class="pillar">
+                <strong data-i18n="about.pillar1.title">APIs &amp; Integrações</strong>
+                <span data-i18n="about.pillar1.desc">Design REST, Swagger, auth JWT e integração com serviços externos.</span>
+              </div>
+              <div class="pillar">
+                <strong data-i18n="about.pillar2.title">Depuração &amp; Qualidade</strong>
+                <span data-i18n="about.pillar2.desc">Isolamento de bugs, testes automatizados, Clean Code e SOLID.</span>
+              </div>
+              <div class="pillar">
+                <strong data-i18n="about.pillar3.title">Trabalho Colaborativo</strong>
+                <span data-i18n="about.pillar3.desc">GitFlow, Scrum e pesquisa conjunta entre IFCE, UNICAMP e UNESP.</span>
+              </div>
+              <div class="pillar">
+                <strong data-i18n="about.pillar4.title">Base Sólida de CC</strong>
+                <span data-i18n="about.pillar4.desc">Sistemas Operacionais, algoritmos, C, Assembly x86 e SystemVerilog.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="skills-grid reveal">
+            <div class="skill-group">
+              <h3 data-i18n="skills.cat1">Backend &amp; APIs</h3>
+              <div class="tag-list">
+                <span class="tag tag-accent">Java</span>
+                <span class="tag tag-accent">Spring Boot</span>
+                <span class="tag tag-accent">Python</span>
+                <span class="tag">FastAPI</span>
+                <span class="tag">Flask</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">NestJS</span>
+                <span class="tag">Express</span>
+                <span class="tag">C# / .NET</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Swagger / OpenAPI</span>
+                <span class="tag">JWT / Spring Security</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 data-i18n="skills.cat2">Dados, Mensageria &amp; DevOps</h3>
+              <div class="tag-list">
+                <span class="tag tag-green">Docker</span>
+                <span class="tag tag-green">Apache Kafka</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">SQLite</span>
+                <span class="tag">Redis</span>
+                <span class="tag">JPA / Hibernate</span>
+                <span class="tag">TypeORM / Prisma</span>
+                <span class="tag">SQLAlchemy</span>
+                <span class="tag">Jest</span>
+                <span class="tag">Robot Framework</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 data-i18n="skills.cat3">Frontend &amp; Game Dev</h3>
+              <div class="tag-list">
+                <span class="tag tag-purple">Astro</span>
+                <span class="tag tag-purple">TypeScript</span>
+                <span class="tag">Vue.js</span>
+                <span class="tag">HTML5 &amp; CSS3</span>
+                <span class="tag tag-purple">Godot Engine 4</span>
+                <span class="tag">GDScript</span>
+                <span class="tag">State Machines</span>
+                <span class="tag">Multiplayer Networking</span>
+                <span class="tag">Shaders</span>
+              </div>
+            </div>
+
+            <div class="skill-group">
+              <h3 data-i18n="skills.cat4">Engenharia &amp; Sistemas</h3>
+              <div class="tag-list">
+                <span class="tag">Git / GitFlow</span>
+                <span class="tag">Clean Code &amp; SOLID</span>
+                <span class="tag">Scrum</span>
+                <span class="tag">Linux</span>
+                <span class="tag">Neovim / tmux / zsh</span>
+                <span class="tag">C</span>
+                <span class="tag">Assembly x86</span>
+                <span class="tag">SystemVerilog</span>
+                <span class="tag">Markdown &amp; LaTeX</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="exp.kicker">02 // Experiência &amp; Laboratórios</span>
+          <h2 class="section-title" data-i18n="exp.title">Atuação prática em desenvolvimento e pesquisa aplicada</h2>
+          <p class="section-subtitle" data-i18n="exp.subtitle">Projetos reais em laboratórios acadêmicos, integração de sistemas web e desenvolvimento colaborativo.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp.nuven.role">Desenvolvedor Backend — Microsserviços</h3>
+                <div class="timeline-org">NUVEN — Núcleo de Visão Computacional e Engenharia</div>
+              </div>
+              <span class="timeline-badge" data-i18n="exp.nuven.badge">Sistemas Distribuídos</span>
+            </div>
+            <p class="timeline-desc" data-i18n="exp.nuven.desc">Atuação no núcleo de engenharia desenvolvendo arquitetura de microsserviços e integração assíncrona entre serviços.</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp.nuven.b1">Desenvolvimento de microsserviços em Java com o ecossistema Spring Boot (Controllers, Services, DTOs e integrações).</li>
+              <li data-i18n="exp.nuven.b2">Implementação de comunicação assíncrona e arquitetura orientada a eventos utilizando Apache Kafka.</li>
+              <li data-i18n="exp.nuven.b3">Criação de ambientes containerizados com Docker, persistência em banco de dados e documentação técnica ponta a ponta.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag tag-accent">Java</span>
+              <span class="tag tag-accent">Spring Boot</span>
+              <span class="tag tag-green">Apache Kafka</span>
+              <span class="tag tag-green">Docker</span>
+              <span class="tag">Microsserviços</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp.maia.role">Desenvolvedor Backend &amp; Integrações</h3>
+                <div class="timeline-org">Projeto MAIA</div>
+              </div>
+              <span class="timeline-badge" data-i18n="exp.maia.badge">Sistema Web + IA</span>
+            </div>
+            <p class="timeline-desc" data-i18n="exp.maia.desc">Atuação no sistema web MAIA voltado à busca/análise de dados, geração automatizada de conteúdo com IA e dashboard de marketing digital.</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp.maia.b1">Criação e manutenção de endpoints de API no backend, incluindo rotas de /dashboard e gerenciamento de tópicos.</li>
+              <li data-i18n="exp.maia.b2">Investigação, isolamento e correção de defeitos em requisições, regras de negócio e fluxos críticos da aplicação.</li>
+              <li data-i18n="exp.maia.b3">Integração entre módulos internos e serviços externos, incluindo a API do RD Station, acompanhada de documentação estruturada.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag tag-accent">APIs REST</span>
+              <span class="tag">RD Station API</span>
+              <span class="tag">Depuração</span>
+              <span class="tag">Documentação Técnica</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp.gpce.role">Pesquisador &amp; Desenvolvedor Web</h3>
+                <div class="timeline-org">GPCE-Games — Grupo de Pesquisa em Computação de Entretenimento (IFCE)</div>
+              </div>
+              <span class="timeline-badge" data-i18n="exp.gpce.badge">Pesquisa · IFCE</span>
+            </div>
+            <p class="timeline-desc" data-i18n="exp.gpce.desc">Membro do Grupo de Pesquisa em Computação de Entretenimento do IFCE Maracanaú, unindo pesquisa científica e desenvolvimento tecnológico.</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp.gpce.b1">Primeiro autor de artigo científico publicado no SBGames 2026 em colaboração com pesquisadores da UNICAMP e UNESP.</li>
+              <li data-i18n="exp.gpce.b2">Desenvolvimento do site institucional do GPCE-Games com Astro, TypeScript, componentes reutilizáveis e layout responsivo.</li>
+              <li data-i18n="exp.gpce.b3">Escrita científica formal em LaTeX (padrão SBC) e prototipagem de jogos experimentais em Godot 4.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag tag-purple">SBGames 2026</span>
+              <span class="tag tag-purple">Astro</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Godot 4</span>
+              <span class="tag">LaTeX</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp.lasic.role">Voluntário em Desenvolvimento e Análise de Sistemas</h3>
+                <div class="timeline-org">LASIC — Laboratório de Sistemas e Inteligência Computacional</div>
+              </div>
+              <span class="timeline-badge" data-i18n="exp.lasic.badge">Laboratório · IFCE</span>
+            </div>
+            <p class="timeline-desc" data-i18n="exp.lasic.desc">Participação voluntária em atividades de engenharia de software e inteligência computacional no LASIC.</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp.lasic.b1">Desenvolvimento e experimentação em Python voltados à resolução prática de problemas computacionais.</li>
+              <li data-i18n="exp.lasic.b2">Prática de análise de sistemas, modelagem de requisitos e trabalho em equipe com metodologias ágeis (Scrum).</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag tag-accent">Python</span>
+              <span class="tag">Análise de Sistemas</span>
+              <span class="tag">Scrum</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role" data-i18n="exp.emef.role">Estagiário</h3>
+                <div class="timeline-org">EMEF Rui Barbosa</div>
+              </div>
+              <span class="timeline-badge" data-i18n="exp.emef.badge">Experiência Profissional</span>
+            </div>
+            <p class="timeline-desc" data-i18n="exp.emef.desc">Atuação administrativa e de suporte tecnológico em ambiente escolar.</p>
+            <ul class="timeline-bullets">
+              <li data-i18n="exp.emef.b1">Atendimento ao público, comunicação clara com a equipe e produção/organização de documentos institucionais.</li>
+              <li data-i18n="exp.emef.b2">Auxílio técnico em rotinas de informática e organização de processos internos.</li>
+            </ul>
+            <div class="tag-list">
+              <span class="tag">Comunicação</span>
+              <span class="tag">Documentação</span>
+              <span class="tag">Suporte em TI</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEARCH PUBLICATION -->
+    <section id="research" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="res.kicker">03 // Produção Científica</span>
+          <h2 class="section-title" data-i18n="res.title">Publicação em destaque</h2>
+          <p class="section-subtitle" data-i18n="res.subtitle">Pesquisa interinstitucional na área de modelagem dinâmica de jogadores e orquestração de conteúdo.</p>
+        </div>
+
+        <article class="research-card reveal">
+          <div class="research-meta">
+            <span class="tag tag-purple" data-i18n="res.badge1">XXV SBGames 2026 · Anais Estendidos</span>
+            <span class="tag tag-green" data-i18n="res.badge2">1º Autor</span>
+            <span class="tag tag-accent" data-i18n="res.badge3">IFCE · UNICAMP · UNESP</span>
+          </div>
+
+          <h3 class="research-title">
+            Design and Orchestration: Dynamic Player Modeling for Immersive Horror Experiences
+          </h3>
+
+          <p class="research-authors">
+            <strong>Jonatas Cleyton Fonseca Coelho</strong> (GPCE – IFCE),
+            Pedro Arruda de Oliveira (UNICAMP),
+            Leonardo Tortoro Pereira (UNESP),
+            Bruno Correia da Silva (GPCE – IFCE)
+          </p>
+
+          <p class="research-abstract" data-i18n="res.abstract">
+            Investigação de design e orquestração dinâmica de conteúdo (Content Orchestration) aplicada a jogos de terror imersivos, utilizando o jogo autoral Like It como estudo de caso. A abordagem emprega o modelo Five Player Traits de Tondello (Aesthetic, Narrative, Goal, Social e Challenge) para ajustar múltiplos elementos do jogo em tempo real e sustentar tensão atmosférica e engajamento.
+          </p>
+
+          <div class="tag-list">
+            <span class="tag">Content Orchestration</span>
+            <span class="tag">Player Modeling</span>
+            <span class="tag">Five Player Traits</span>
+            <span class="tag">Procedural Content Generation</span>
+            <span class="tag">Horror Games</span>
+          </div>
+
+          <div class="research-actions">
+            <a href="https://sol.sbc.org.br/index.php/sbgames_estendido/article/view/45909" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+              <span data-i18n="res.btn.paper">Ler Artigo (SBC OpenLib)</span>
+            </a>
+            <a href="https://github.com/JoJonatasCoelho/Like-it" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="res.btn.repo">Repositório Like It</a>
+            <a href="https://jojonatascoelho.itch.io/like-it" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="res.btn.play">Jogar no Itch.io</a>
+            <a href="https://portal.ifce.edu.br/campus/maracanau/deppi/grupos-de-pesquisa/grupo-de-pesquisa-computacao-de-entretenimento-gpce-games/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="res.btn.group">Página GPCE-Games</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="proj.kicker">04 // Portfólio Técnico</span>
+          <h2 class="section-title" data-i18n="proj.title">Projetos em destaque</h2>
+          <p class="section-subtitle" data-i18n="proj.subtitle">Seleção curada priorizando backend, APIs, sistemas web, desenvolvimento de jogos em Godot 4 e fundamentos de ciência da computação.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filtrar projetos por categoria">
+          <button class="filter-btn active" type="button" data-filter="all" aria-pressed="true" data-i18n="proj.filter.all">Todos</button>
+          <button class="filter-btn" type="button" data-filter="backend" aria-pressed="false" data-i18n="proj.filter.backend">Backend &amp; APIs</button>
+          <button class="filter-btn" type="button" data-filter="web" aria-pressed="false" data-i18n="proj.filter.web">Web &amp; Sistemas</button>
+          <button class="filter-btn" type="button" data-filter="games" aria-pressed="false" data-i18n="proj.filter.games">Jogos (Godot 4)</button>
+          <button class="filter-btn" type="button" data-filter="systems" aria-pressed="false" data-i18n="proj.filter.systems">Sistemas &amp; Baixo Nível</button>
+        </div>
+
+        <div class="projects-grid">
+          <!-- 1. MAIA -->
+          <article class="project-card project-featured reveal" data-category="backend web">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.backend">Backend &amp; APIs</span>
+              <span class="tag tag-green">IA + APIs</span>
+            </div>
+            <h3 data-i18n="proj.maia.title">Projeto MAIA — Plataforma Web &amp; APIs com IA</h3>
+            <p data-i18n="proj.maia.desc">Sistema web modular de análise de dados, geração automatizada de conteúdo com IA e dashboard administrativo. Atuação em endpoints de API (/dashboard e tópicos), depuração de defeitos, integração com RD Station e documentação técnica.</p>
+            <div class="tag-list">
+              <span class="tag">REST API</span>
+              <span class="tag">RD Station</span>
+              <span class="tag">Debugging</span>
+              <span class="tag">Docs</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-note" data-i18n="proj.maia.note">Projeto corporativo / repositório privado</span>
+            </div>
+          </article>
+
+          <!-- 2. JAcademico -->
+          <article class="project-card project-featured reveal" data-category="backend web">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.backend">Backend &amp; APIs</span>
+              <span class="tag tag-accent">Java 17</span>
+            </div>
+            <h3 data-i18n="proj.jacademico.title">JAcademico — Controle Acadêmico</h3>
+            <p data-i18n="proj.jacademico.desc">Aplicação backend completa em Java 17 e Spring Boot (Web, Security, JPA/Hibernate e Thymeleaf) para gestão de alunos, disciplinas e matrículas, com PostgreSQL, controle de acesso por roles e Docker Compose.</p>
+            <div class="tag-list">
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Security</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Docker</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/JAcademico" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.github">GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. NNEnterpriseManagement -->
+          <article class="project-card project-featured reveal" data-category="backend">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.backend">Backend &amp; APIs</span>
+              <span class="tag tag-accent">TypeScript</span>
+            </div>
+            <h3 data-i18n="proj.nn.title">NNEnterpriseManagement — API Corporativa</h3>
+            <p data-i18n="proj.nn.desc">API REST completa para gestão de empresas, endereços, contatos e usuários construída com NestJS, TypeScript, TypeORM e PostgreSQL. Inclui autenticação JWT, RBAC (Admin/User), validação de DTOs e Swagger.</p>
+            <div class="tag-list">
+              <span class="tag">NestJS</span>
+              <span class="tag">TypeORM</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">JWT / Swagger</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/NNEnterpriseManagement" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.github">GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. SoftCards -->
+          <article class="project-card reveal" data-category="backend">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.backend">Backend &amp; APIs</span>
+              <span class="tag">Node.js</span>
+            </div>
+            <h3 data-i18n="proj.softcards.title">SoftCards API — Repetição Espaçada</h3>
+            <p data-i18n="proj.softcards.desc">API RESTful de flashcards orientada a Clean Architecture e segurança: autenticação JWT + bcrypt, documentação Swagger/OpenAPI, Helmet, Rate Limit, testes automatizados com Jest e ambiente Docker.</p>
+            <div class="tag-list">
+              <span class="tag">Express</span>
+              <span class="tag">Jest</span>
+              <span class="tag">Swagger</span>
+              <span class="tag">Docker</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/SoftCards" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.github">GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. GPCE-Games Website -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.web">Web &amp; Institucional</span>
+              <span class="tag tag-purple">Astro</span>
+            </div>
+            <h3 data-i18n="proj.gpce.title">Site Institucional — GPCE-Games (IFCE)</h3>
+            <p data-i18n="proj.gpce.desc">Desenvolvimento do site institucional para o grupo de pesquisa GPCE-Games usando Astro, TypeScript, HTML e CSS, com arquitetura de componentes reutilizáveis, estruturação de conteúdo e design responsivo.</p>
+            <div class="tag-list">
+              <span class="tag">Astro</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">HTML / CSS</span>
+              <span class="tag">UI Responsiva</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://portal.ifce.edu.br/campus/maracanau/deppi/grupos-de-pesquisa/grupo-de-pesquisa-computacao-de-entretenimento-gpce-games/" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.gpce.link">Portal IFCE</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Focus Project -->
+          <article class="project-card reveal" data-category="backend web">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.backend">Backend &amp; APIs</span>
+              <span class="tag">C# / .NET</span>
+            </div>
+            <h3 data-i18n="proj.focus.title">Focus Project — Backend &amp; Gestão</h3>
+            <p data-i18n="proj.focus.desc">Gestão técnica e desenvolvimento do Focus-Backend em C# / .NET integrado aos frontends Web e Mobile em Vue.js (org SoftworksFocus), voltado à organização colaborativa de grupos, tarefas e anexos.</p>
+            <div class="tag-list">
+              <span class="tag">C# / .NET</span>
+              <span class="tag">Vue.js</span>
+              <span class="tag">REST API</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/SoftworksFocus/Focus-Backend" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.github">GitHub</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+              <a href="https://github.com/SoftworksFocus" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.org">Organização</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Like It -->
+          <article class="project-card reveal" data-category="games">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.games">Game Dev · Godot 4</span>
+              <span class="tag tag-purple">SBGames</span>
+            </div>
+            <h3 data-i18n="proj.likeit.title">Like It — Terror Psicológico &amp; Pesquisa</h3>
+            <p data-i18n="proj.likeit.desc">Jogo narrativo em primeira pessoa desenvolvido em Godot 4 (equipe Softworks) que serviu de objeto de estudo para o artigo no SBGames 2026 sobre orquestração dinâmica de conteúdo e modelagem de jogadores.</p>
+            <div class="tag-list">
+              <span class="tag">Godot 4</span>
+              <span class="tag">GDScript</span>
+              <span class="tag">Player Modeling</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/Like-it" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.github">GitHub</span>
+              </a>
+              <a href="https://jojonatascoelho.itch.io/like-it" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.play">Jogar no Itch.io</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 8. Calice -->
+          <article class="project-card reveal" data-category="games">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.games">Game Dev · Godot 4</span>
+              <span class="tag">Game Jam</span>
+            </div>
+            <h3 data-i18n="proj.calice.title">Calice — Point-and-Click Surrealista</h3>
+            <p data-i18n="proj.calice.desc">Jogo 2D investigativo desenvolvido em Godot 4 na Game Jam Horizonte Digital (equipe Softworks), com enigmas de viagem temporal, arquitetura modular orientada a componentes e versionamento com feature branches.</p>
+            <div class="tag-list">
+              <span class="tag">Godot 4</span>
+              <span class="tag">GDScript</span>
+              <span class="tag">GitFlow</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://jojonatascoelho.itch.io/calice" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.play">Jogar no Itch.io</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 9. Who Laughs Best -->
+          <article class="project-card reveal" data-category="games">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.games">Game Dev · Godot 4</span>
+              <span class="tag">2D Brawler</span>
+            </div>
+            <h3 data-i18n="proj.wlb.title">Who Laughs Best (Quem Ri Por Último)</h3>
+            <p data-i18n="proj.wlb.desc">Brawler de plataforma 2D em Godot 4 com mecânica invertida — vence quem errar ataques de forma estratégica para encher a barra de risada — com remapeamento completo de controles e sistema de armadilhas.</p>
+            <div class="tag-list">
+              <span class="tag">Godot 4</span>
+              <span class="tag">GDScript</span>
+              <span class="tag">Input Remapping</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/Quem-Ri-Por-Ultimo" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.github">GitHub</span>
+              </a>
+              <a href="https://jojonatascoelho.itch.io/wlb" target="_blank" rel="noopener noreferrer" class="project-link">
+                <span data-i18n="proj.link.play">Jogar no Itch.io</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- 10. OS Simulators -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.systems">Sistemas &amp; Baixo Nível</span>
+              <span class="tag tag-green">Python</span>
+            </div>
+            <h3 data-i18n="proj.os.title">Simuladores de Sistemas Operacionais (LFS &amp; Memória)</h3>
+            <p data-i18n="proj.os.desc">Dois simuladores experimentais em Python: Garbage Collector em Log-Structured File Systems (Greedy vs. Cost-Benefit) e substituição de páginas (LRU, FIFO, OPT) com threads concorrentes e gráficos de benchmark.</p>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">Threads</span>
+              <span class="tag">LFS / GC</span>
+              <span class="tag">Matplotlib</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/GarbageCollection" target="_blank" rel="noopener noreferrer" class="project-link">LFS GarbageCollection</a>
+              <a href="https://github.com/JoJonatasCoelho/ProcessVSMemory" target="_blank" rel="noopener noreferrer" class="project-link">ProcessVSMemory</a>
+            </div>
+          </article>
+
+          <!-- 11. Low-Level & Hardware -->
+          <article class="project-card reveal" data-category="systems">
+            <div class="project-head">
+              <span class="project-category" data-i18n="proj.cat.systems">Sistemas &amp; Baixo Nível</span>
+              <span class="tag">C · ASM · SV</span>
+            </div>
+            <h3 data-i18n="proj.lowlevel.title">Computação de Baixo Nível &amp; Hardware</h3>
+            <p data-i18n="proj.lowlevel.desc">Coleção de implementações de base em Ciência da Computação: clusterização de imagens em C (ImageCluster), rotinas em Assembly x86 e circuitos digitais em SystemVerilog (Conversor BCD, LFSR e Somador Serial).</p>
+            <div class="tag-list">
+              <span class="tag">C</span>
+              <span class="tag">Assembly x86</span>
+              <span class="tag">SystemVerilog</span>
+            </div>
+            <div class="project-footer">
+              <a href="https://github.com/JoJonatasCoelho/ImageCluster" target="_blank" rel="noopener noreferrer" class="project-link">ImageCluster</a>
+              <a href="https://github.com/JoJonatasCoelho/ConversorBCD" target="_blank" rel="noopener noreferrer" class="project-link">ConversorBCD</a>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 2rem; text-align: center;" class="reveal">
+          <a href="https://github.com/JoJonatasCoelho?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            <span data-i18n="proj.more">Ver todos os 30+ repositórios no GitHub</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker" data-i18n="edu.kicker">05 // Formação &amp; Qualificações</span>
+          <h2 class="section-title" data-i18n="edu.title">Base acadêmica e qualificação contínua</h2>
+        </div>
+
+        <div class="edu-grid">
+          <div class="card reveal">
+            <h3 style="margin:0 0 1.15rem; font-family:var(--font-mono); font-size:0.9rem; color:var(--accent);" data-i18n="edu.academic">Formação Acadêmica</h3>
+
+            <div class="edu-item">
+              <h3 data-i18n="edu.cs.title">Bacharelado em Ciência da Computação</h3>
+              <p class="edu-org" data-i18n="edu.cs.org">Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE – Maracanaú)</p>
+              <p class="edu-meta" data-i18n="edu.cs.meta">Em andamento · Pesquisa no GPCE-Games, LASIC e NUVEN</p>
+            </div>
+
+            <div class="edu-item">
+              <h3 data-i18n="edu.hs.title">Ensino Médio Completo</h3>
+              <p class="edu-org" data-i18n="edu.hs.org">Liceu Professor Francisco Oscar Rodrigues</p>
+              <p class="edu-meta" data-i18n="edu.hs.meta">Concluído</p>
+            </div>
+          </div>
+
+          <div class="card reveal">
+            <h3 style="margin:0 0 1.15rem; font-family:var(--font-mono); font-size:0.9rem; color:var(--accent);" data-i18n="edu.certs">Cursos &amp; Qualificações</h3>
+            <ul class="cert-list">
+              <li class="cert-item">
+                <div>
+                  <strong data-i18n="edu.c1.title">Curso Profissionalizante em Tecnologia da Informação</strong>
+                  <span data-i18n="edu.c1.org">Instituição: Future</span>
+                </div>
+                <span class="cert-hours">270h</span>
+              </li>
+              <li class="cert-item">
+                <div>
+                  <strong data-i18n="edu.c2.title">Curso Informática Essencial Completo</strong>
+                  <span data-i18n="edu.c2.org">Instituição: Netway</span>
+                </div>
+                <span class="cert-hours">95h</span>
+              </li>
+              <li class="cert-item">
+                <div>
+                  <strong data-i18n="edu.c3.title">Curso de Gestão Empresarial</strong>
+                  <span data-i18n="edu.c3.org">Instituição: IBEP</span>
+                </div>
+                <span class="cert-hours">64h</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div>
+            <span class="section-kicker" data-i18n="contact.kicker">06 // Contato</span>
+            <h2 data-i18n="contact.title">Vamos construir algo juntos?</h2>
+            <p data-i18n="contact.desc">Estou disponível para oportunidades de estágio ou desenvolvimento backend (Java/Spring, Python, Node.js), projetos web e colaborações em pesquisa científica.</p>
+
+            <div class="social-row">
+              <a href="https://www.linkedin.com/in/jonatas-cleyton-fonseca-325121292" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">LinkedIn</a>
+              <a href="https://github.com/JoJonatasCoelho" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              <a href="https://jojonatascoelho.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Itch.io</a>
+            </div>
+          </div>
+
+          <div class="contact-cards">
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-row-label" data-i18n="contact.email.academic">E-mail Acadêmico (IFCE)</span>
+                <a class="contact-row-value" href="mailto:jonatas.coelho62@aluno.ifce.edu.br">jonatas.coelho62@aluno.ifce.edu.br</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="jonatas.coelho62@aluno.ifce.edu.br" data-i18n="contact.copy">Copiar</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-row-label" data-i18n="contact.email.personal">E-mail Pessoal</span>
+                <a class="contact-row-value" href="mailto:jonatascleytonf@gmail.com">jonatascleytonf@gmail.com</a>
+              </div>
+              <button class="copy-btn" type="button" data-copy="jonatascleytonf@gmail.com" data-i18n="contact.copy">Copiar</button>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <span class="contact-row-label" data-i18n="contact.location.label">Localização</span>
+                <span class="contact-row-value" data-i18n="contact.location.value">Maracanaú, Ceará — Brasil (Remoto / Presencial)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; <span id="year">2026</span> <span data-i18n="footer.rights">Jonatas Cleyton Fonseca Coelho (@JoJonatasCoelho).</span></div>
+      <div data-i18n="footer.built">Construído com HTML, CSS e JS puro · Hospedado no GitHub Pages.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>
