@@ -1,11 +1,11 @@
 # JoJonatasCoelho.github.io
 
-Portfólio pessoal de **Jonatas Cleyton Fonseca Coelho** (`@JoJonatasCoelho`), hospedado no GitHub Pages em [jojonatascoelho.github.io](https://jojonatascoelho.github.io/).
+Portfólio técnico de **Jonatas Cleyton Fonseca Coelho** (`@JoJonatasCoelho`), publicado via GitHub Pages em [jojonatascoelho.github.io](https://jojonatascoelho.github.io/).
 
 ## Estrutura
 
-- `index.html` — Estrutura semântica com seções de Sobre, Competências, Experiência/Laboratórios, Publicação Científica (SBGames 2026), Projetos filtráveis, Formação e Contato.
-- `styles.css` — Layout responsivo com suporte a tema escuro/claro e design moderno.
-- `script.js` — Alternância de idioma (PT-BR / EN), tema escuro/claro, filtro de projetos por categoria, cópia de e-mail e animações de scroll.
-- `favicon.svg` — Ícone vetorial `JC`.
-- `.nojekyll` — Garante publicação estática direta no GitHub Pages.
+- `index.html` — Layout editorial em duas colunas com perfil, projetos em destaque (diagramas arquiteturais e capturas reais), índice filtrável, experiência, publicação (XXV SBGames 2026), formação e contato.
+- `styles.css` — Estética editorial de alto contraste (`#F5F4F0` claro / `#111111` grafite fosco), acento único (`#D9480F`), `Space Grotesk`, `DM Sans` e `IBM Plex Mono`.
+- `script.js` — Alternância PT-BR/EN, tema claro/escuro, filtro por categoria no índice de projetos e cópia de e-mail.
+- `favicon.svg` — Monograma vetorial `JC`.
+- `.nojekyll` — Publicação estática direta no GitHub Pages.
